@@ -1,4 +1,5 @@
 package Message;
+import java.util.*;
 
 public class HelloWorldMessage {
 	public static void main(String[] args) {
@@ -6,7 +7,10 @@ public class HelloWorldMessage {
 		System.out.println("Hello "+name);
 	}
 	public static String greet() {
-		return "Nivedhitha";
+		Scanner sc=new Scanner(System.in);
+		String name=sc.next();
+		sc.close();
+		return name;
 	}
 
 }
